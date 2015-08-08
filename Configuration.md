@@ -61,6 +61,18 @@ entitiesDrops:
     randomMax: 6 # Maximum par stack
 ```
 
+## Génération de Nether
+
+Cette fonctionnalité permet de "générer" des forteresses du nether dans l'overworld.
+Ces forteresses sont des schématics fournies dans le dossier `FastSurvival/schematics`. Le plugin vient également avec un certain nombre de schematics.
+
+```yaml
+netherGen:
+  enabled: true # Activer la génération de nethers
+  probability: 0.01 # Probabilité de génération d'un nether dans un chunk
+  log: false # true affiche les temps de génération de chaque nether
+```
+
 ## Améliorations individuelles
 
 ```yaml
