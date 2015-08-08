@@ -59,6 +59,17 @@ entitiesDrops:
     randomMax: 6 # Maximum stack size
 ```
 
+## Nether Forteress Generation
+
+This feature "generates" nether fortresses into the overworld. These fortresses are Schematics, loaded from files dropped into the `FastSurvival/schematics/` folder. Some schematics are already bundled with the plugin, so you don't need to download anything more to play.
+
+```yaml
+netherGen:
+  enabled: true
+  probability: 0.01 # Probability for a nether fortress to be generated in a chunk
+  log: false # When enabled, the server prints total generation time for each fortress. May be usefull if you think the generation cause lags
+```
+
 ## Misc improvements
 
 ```yaml
